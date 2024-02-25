@@ -26,7 +26,7 @@ npx vscode-tmgrammar-test \
     tests/syntax_test_slim.slim > results.txt
 ```
 
-There is also the [`tests/test_suite.slim`](https://github.com/borama/vscode-ruby-slim/blob/main/tests/test_suite.slim) file that can be opened and inspected visually. It is extracted from the [Literate tests](https://github.com/slim-template/slim/blob/main/test/literate/TESTS.md) in the Slim repository.
+There is also the [`tests/test_suite.slim`](https://github.com/borama/vscode-ruby-slim/blob/main/tests/test_suite.slim) file that can be opened and inspected visually. It has been extracted from the [Literate tests](https://github.com/slim-template/slim/blob/main/test/literate/TESTS.md) in the Slim repository.
 
 ### Slim output test
 
