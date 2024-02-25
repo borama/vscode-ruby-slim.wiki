@@ -15,7 +15,9 @@ npx js-yaml syntaxes/interpolated-ruby.yaml > syntaxes/interpolated-ruby.json
 
 ### Tests run
 
-See the [vscode-tmgrammar-test](https://github.com/PanAeon/vscode-tmgrammar-test) project.
+Install the [vscode-tmgrammar-test](https://github.com/PanAeon/vscode-tmgrammar-test) tool.
+
+Run tests and inspect the `results.txt` file.
 
 ```sh
 npx vscode-tmgrammar-test \
@@ -33,6 +35,8 @@ npx vscode-tmgrammar-test \
     -g tests/support_grammars/html-derivative.tmLanguage.json \
     tests/syntax_test_slim.slim > results.txt
 ```
+
+The support grammars for Ruby and ERB were taken from the [vscode-ruby-lsp](https://github.com/Shopify/vscode-ruby-lsp/tree/main/grammars) project. The other ones from various other sources.
 
 There is also the [`tests/test_suite.slim`](https://github.com/borama/vscode-ruby-slim/blob/main/tests/test_suite.slim) file that can be opened and inspected visually. It has been extracted from the [Literate tests](https://github.com/slim-template/slim/blob/main/test/literate/TESTS.md) in the Slim repository.
 
