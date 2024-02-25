@@ -21,11 +21,11 @@ See the [vscode-tmgrammar-test](https://github.com/PanAeon/vscode-tmgrammar-test
 npx vscode-tmgrammar-test \
     -g syntaxes/slim.tmLanguage.json \
     -g tests/support_grammars/html.tmLanguage.json \
-    -g tests/support_grammars/ruby.tmLanguage.json \
+    -g tests/support_grammars/ruby.cson.json \
     -g tests/support_grammars/coffeescript.tmLanguage.json \
     -g tests/support_grammars/css.tmLanguage.json \
     -g tests/support_grammars/less.tmLanguage.json \
-    -g tests/support_grammars/erb.tmLanguage.json \
+    -g tests/support_grammars/erb.cson.json \
     -g tests/support_grammars/JavaScript.tmLanguage.json \
     -g tests/support_grammars/markdown.tmLanguage.json \
     -g tests/support_grammars/scss.tmLanguage.json \
