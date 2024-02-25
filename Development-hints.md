@@ -1,5 +1,13 @@
 ### YAML compilation
 
+The grammar itself is defined in YAML files. They need to be [converted to JSON](https://code.visualstudio.com/api/language-extensions/syntax-highlight-guide#developing-a-new-grammar-extension) before VSCode can work with them. First, install the conversion tool as a dev dependency:
+
+```bash
+npm install js-yaml --save-dev
+```
+
+Then:
+
 ```bash
 npx js-yaml syntaxes/slim.tmLanguage.yaml > syntaxes/slim.tmLanguage.json
 npx js-yaml syntaxes/interpolated-ruby.yaml > syntaxes/interpolated-ruby.json
