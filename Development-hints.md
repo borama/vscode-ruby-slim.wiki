@@ -41,3 +41,8 @@ echo "markdown:
 ```bash
 npx vsce package
 ```
+
+### Changelog tips
+
+See [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
+
